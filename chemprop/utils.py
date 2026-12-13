@@ -10,6 +10,9 @@ from time import time
 from typing import Any, Callable, List, Tuple
 import collections
 
+if hasattr(torch.serialization, "add_safe_globals"):
+    torch.serialization.add_safe_globals([argparse.Namespace])
+
 import torch
 import torch.nn as nn
 import numpy as np
