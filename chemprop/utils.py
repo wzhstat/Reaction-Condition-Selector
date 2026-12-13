@@ -9,11 +9,12 @@ import re
 from time import time
 from typing import Any, Callable, List, Tuple
 import collections
+import torch
 
 if hasattr(torch.serialization, "add_safe_globals"):
     torch.serialization.add_safe_globals([argparse.Namespace])
 
-import torch
+
 import torch.nn as nn
 import numpy as np
 from torch.optim import Adam, Optimizer
