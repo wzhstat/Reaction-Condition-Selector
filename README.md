@@ -13,7 +13,7 @@ pip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1+cu1
 pip install numpy==1.26.4 pandas==1.5.3 \
 pip install chemprop==1.6.1 \
 pip install torch-geometric==2.3.0 \
-conda install rdkit=2023.3.3 -c rdkit \
+conda install rdkit=2023.3.3 -c conda-forge \
 ```
 We also provide the corresponding environment file, You can reproduce the environment directly through the provided .yaml file.<br>
 ```
