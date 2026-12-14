@@ -9,7 +9,7 @@ To run the reaction condition selector you need to make sure you have installed 
 ```
 conda create -n Cluster_Predictor python=3.10 \
 conda activate Cluster_Predictor \
-pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124 \
+python -m pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128 \
 pip install numpy==1.26.4 pandas==1.5.3 \
 pip install chemprop==1.6.1 \
 pip install torch-geometric==2.3.0 \
